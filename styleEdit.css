@@ -1,0 +1,81 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #A3DC9A;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 5px 0;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.tambah {
+    background-color: #28a745;
+    color: white;
+}
+
+.tambah:hover {
+    background-color: #218838;
+}
+
+.edit {
+    background-color: #007bff;
+    color: white;
+}
+
+.edit:hover {
+    background-color: #0069d9;
+}
+
+.hapus {
+    background-color: #dc3545;
+    color: white;
+}
+
+.hapus:hover {
+    background-color: #c82333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+table th {
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+table tr:hover {
+    background-color: #f9f9f9;
+}
